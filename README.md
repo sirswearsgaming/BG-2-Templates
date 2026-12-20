@@ -39,6 +39,10 @@ python3 scripts/mc_convert.py minecolonies-<version>.jar MineColonies_BG2.zip
 Download `bg2-templates.skill` from **Releases** and add it on Claude's Plugins page (**Add → Upload plugin**), if your account allows it.
 After that, Claude knows the template formats, the paste rules and these tools.
 
+## Made with AI
+
+This project was built with help from Claude (Anthropic). [`AI_DISCLOSURE.md`](AI_DISCLOSURE.md) says what the player made and what AI made.
+
 ## License
 
 GPL-3.0 (see `LICENSE`). The MineColonies templates are modified versions of MineColonies' own GPL-3.0 blueprints; credits and changes are listed in [`minecolonies/NOTICE.md`](minecolonies/NOTICE.md).
